@@ -1,0 +1,67 @@
+/* Alap stílusok */
+body {
+    font-family: Verdana, sans-serif; /* Verdana vagy talpatlan betűtípus */
+    background-color: cornsilk; /* Hátteret cornsilk színűre állítjuk */
+    margin: 0;
+    padding: 1rem; /* Az oldal körüli belső margó 1rem */
+}
+
+/* H1 */
+h1 {
+    text-align: center;
+    font-size: 2em;
+    color: #333;
+}
+
+/* Form stílus */
+form {
+    display: flex;
+    justify-content: center;
+    margin: 1rem 0; /* Form margó felül és alul 1rem, két oldalon 0 */
+}
+
+/* Szöveges mező stílusa */
+#uj-elem {
+    padding: 10px;
+    font-size: 1.1rem; /* A szöveges mező betűmérete 1.1rem */
+    margin-right: 10px;
+    width: 200px;
+}
+
+/* Gomb stílus */
+button {
+    padding: 10px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* Lista szakasz */
+#lista {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0.5rem 0; /* Lista margó felül és alul 0.5rem, két oldalon 0 */
+    font-size: 1.1rem; /* Lista betűmérete 1.1rem */
+}
+
+/* Listaelemek */
+.lista-elem {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 0.5rem 0; /* Listaelemek margója felül és alul 0.5rem, két oldalon 0 */
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Gomb a listaelemekben */
+.lista-elem button {
+    font-size: 1rem; /* A gomb betűmérete 1rem */
+    margin-right: 0.5rem; /* A gomb jobb oldali margója 0.5rem */
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
