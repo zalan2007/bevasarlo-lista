@@ -2,22 +2,21 @@
 <html lang="hu">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bevásárlólista</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Chuck Norris Vicc Generátor</title>
+    <link rel="stylesheet" href="">
 </head>
 <body>
-    <h1>Bevásárlólista</h1>
 
-    <!-- Form -->
-    <form id="form">
-        <input type="text" id="uj-elem" placeholder="Új elem hozzáadása" />
-        <button type="submit">Hozzáadás</button>
-    </form>
+    <h1>Chuck Norris Vicc Generátor 🤠</h1>
 
-    <!-- Lista szakasz -->
-    <div id="lista"></div>
+    <select id="categorySelect">
+        <option>Betöltés...</option>
+    </select>
 
-    <script src="app.js"></script>
+    <button id="jokeBtn">Vicc lekérése</button>
+
+    <div id="joke"></div>
+
+    <script src="api.js"></script>
 </body>
 </html>
